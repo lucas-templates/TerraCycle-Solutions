@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Recycling Symbol -->
+  <circle cx="50" cy="50" r="48" fill="#0077B6" stroke="#00A676" stroke-width="2"/>
+  
+  <!-- Three arrows forming recycling symbol -->
+  <path d="M 50 15 L 70 35 L 60 35 L 60 50 L 40 50 L 40 35 L 30 35 Z" 
+        fill="#00A676" 
+        stroke="#FFFFFF" 
+        stroke-width="1.5"/>
+  
+  <path d="M 30 50 L 10 70 L 20 70 L 20 85 L 40 85 L 40 70 L 50 70 Z" 
+        fill="#FF6B35" 
+        stroke="#FFFFFF" 
+        stroke-width="1.5"/>
+  
+  <path d="M 70 50 L 90 30 L 80 30 L 80 15 L 60 15 L 60 30 L 50 30 Z" 
+        fill="#00A676" 
+        stroke="#FFFFFF" 
+        stroke-width="1.5"/>
+</svg>
+
